@@ -1,7 +1,5 @@
 # Cauã Oliveira
 
-**Software Developer**
-
 8,760+ hours using VS Code.
 
 ---
