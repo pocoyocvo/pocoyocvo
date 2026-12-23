@@ -11,6 +11,9 @@ Desenvolvimento de sistemas multiplayer, ferramentas para jogos e interfaces.
 [![Seguidores](https://img.shields.io/github/followers/pocoyocvo?label=Seguidores&color=238636&style=flat-square)](https://github.com/pocoyocvo?tab=followers)
 ![VS Code](https://img.shields.io/badge/VS%20Code-8.760%2B%20horas-007ACC?style=flat-square)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cau%C3%A3-oliveira-69038b457/)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1551614393542770708)
+
 </div>
 
 ## Sobre mim
