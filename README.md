@@ -21,7 +21,7 @@ Tenho interesse em arquitetura de software, integração de interfaces e otimiza
 
 ## Tecnologias e ferramentas
 
-![Skills](https://skillicons.dev/icons?i=html,js,java,rust,cpp&theme=dark)
+![Skills](https://skillicons.dev/icons?i=html,css,js,java,rust,cpp&theme=dark)
 
 ## Estatísticas do GitHub
 
